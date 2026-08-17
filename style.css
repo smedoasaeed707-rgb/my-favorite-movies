@@ -1,0 +1,43 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: content-box;
+}
+
+.photo{
+    width: 380px;
+    height: 350px;
+}
+.item{
+    display: flex;
+    justify-content: center;
+}
+.btn{
+    border-radius: 40px;
+    height: 80px;
+    width: 145px;
+    font-size: 20px;
+}
+.nav{
+    height: 40px;
+    width: auto;
+    background-color: aqua;
+}
+.words{
+
+    width: 270px;
+}
+.edit{
+    display: flex;
+  gap: 45px;
+    align-items: center;
+    height: 355px;
+}
+.tab{
+   
+    width: 415px;
+}
+.vid{
+    width: 415px;
+    height: 200px;
+}
